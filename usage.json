@@ -1,16 +1,1 @@
-{
-  "updated_at": "2026-12-10T18:28:19+08:00",
-  "updated_label": "12/10 18:28",
-  "weekly": {
-    "plan": "免费档",
-    "used_percent": 17,
-    "remaining_percent": 83,
-    "reset_at": "2026-12-16T11:57:00+08:00",
-    "reset_label": "12/16 周三 11:57 重置"
-  },
-  "extra_pool": {
-    "used_percent": 0,
-    "remaining_percent": 100,
-    "remaining_tokens": "30B"
-  }
-}
+{"extra_pool":{"remaining_percent":100,"remaining_tokens":"30B","used_percent":0},"updated_at":"2026-12-10T21:28:30+08:00","updated_label":"12/10 21:28","weekly":{"plan":"免费档","remaining_percent":78,"reset_at":"2026-12-16T11:57:00+08:00","reset_label":"12/16 周三 11:57 重置","used_percent":22}}
