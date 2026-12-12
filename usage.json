@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-12T15:28:18+08:00",
-  "updated_label": "12/12 15:28",
+  "updated_at": "2026-12-12T20:57:57+08:00",
+  "updated_label": "12/12 20:57",
   "weekly": {
     "plan": "免费档",
-    "used_percent": 41,
-    "remaining_percent": 59,
+    "used_percent": 44,
+    "remaining_percent": 56,
     "reset_at": "2026-12-16T11:57:00+08:00",
     "reset_label": "12/16 周三 11:57 重置"
   },
